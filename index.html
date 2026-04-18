@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Andie's Restaurant – Lafayette, IN</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ===== NAV ===== -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="logo" data-page="home">Andie's</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home"    class="nav-link active" data-page="home">Home</a></li>
+        <li><a href="#menu"    class="nav-link" data-page="menu">Menu</a></li>
+        <li><a href="#about"   class="nav-link" data-page="about">About</a></li>
+        <li><a href="#gallery" class="nav-link" data-page="gallery">Gallery</a></li>
+        <li><a href="#contact" class="nav-link" data-page="contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== HOME ===== -->
+  <section id="home" class="page active">
+    <div class="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-content">
+        <p class="hero-tag">Est. Lafayette, Indiana</p>
+        <h1>Where Every Morning<br><em>Feels Like Home</em></h1>
+        <p class="hero-sub">Classic American diner cooking with generous portions,<br>warm smiles, and prices that make sense.</p>
+        <div class="hero-cta">
+          <a href="#menu" class="btn btn-primary nav-trigger" data-target="menu">View Menu</a>
+          <a href="#contact" class="btn btn-outline nav-trigger" data-target="contact">Find Us</a>
+        </div>
+        <div class="hero-badges">
+          <div class="badge"><span class="badge-num">4.4★</span><span>Google Rating</span></div>
+          <div class="badge"><span class="badge-num">570+</span><span>Reviews</span></div>
+          <div class="badge"><span class="badge-num">$10–20</span><span>Per Person</span></div>
+        </div>
+      </div>
+      <div class="hero-image-col">
+        <div class="hero-plate">
+          <div class="plate-ring"></div>
+          <div class="plate-inner">
+            <div class="food-icon">🍳</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Features strip -->
+    <div class="features-strip">
+      <div class="feature"><span class="feat-icon">🍽️</span><div><strong>Dine-In</strong><p>Cozy vintage atmosphere</p></div></div>
+      <div class="feature"><span class="feat-icon">🥡</span><div><strong>Takeaway</strong><p>Ready when you are</p></div></div>
+      <div class="feature"><span class="feat-icon">🚗</span><div><strong>Delivery</strong><p>Straight to your door</p></div></div>
+      <div class="feature"><span class="feat-icon">⏰</span><div><strong>Open Daily</strong><p>7 AM – 2 PM</p></div></div>
+    </div>
+
+    <!-- Testimonials -->
+    <div class="section-wrap">
+      <div class="section-header">
+        <span class="label">What Guests Say</span>
+        <h2>Loved by the Community</h2>
+      </div>
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"We went to Andie's for breakfast on a Sunday morning. The service was fast and friendly. The atmosphere is like an old diner — really cool. I had the French toast and several links of sausage. It was all delicious!"</p>
+          <div class="reviewer"><div class="avatar">M</div><div><strong>Milton Anderson</strong><span>Local Guide · 218 reviews</span></div></div>
+        </div>
+        <div class="review-card featured">
+          <div class="stars">★★★★★</div>
+          <p>"Oh wow! The first time coming here, and wow, the food was awesome. I ate everything on my plate. I had the Farmer's dish — 2 eggs, 2 sausage links, biscuits and gravy, and hash browns. The service was also great."</p>
+          <div class="reviewer"><div class="avatar">J</div><div><strong>JUNEORJUNE</strong><span>Local Guide · 120 reviews</span></div></div>
+        </div>
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"Great place to dine. Huge portions, decent prices, excellent service. Just a tiny vintage diner with welcoming staff and great food at a good price. Good ham and beans, cornbread on Wednesdays. Great hamburgers!"</p>
+          <div class="reviewer"><div class="avatar">A</div><div><strong>Happy Guest</strong><span>Regular Visitor</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MENU ===== -->
+  <section id="menu" class="page">
+    <div class="page-hero menu-hero">
+      <div class="page-hero-content">
+        <span class="label">What We Serve</span>
+        <h1>Our Menu</h1>
+        <p>Classic American comfort food made fresh every morning.</p>
+      </div>
+    </div>
+
+    <div class="section-wrap">
+      <div class="menu-tabs" id="menu-tabs">
+        <button class="tab-btn active" data-cat="breakfast">Breakfast</button>
+        <button class="tab-btn" data-cat="lunch">Lunch</button>
+        <button class="tab-btn" data-cat="specials">Daily Specials</button>
+        <button class="tab-btn" data-cat="drinks">Drinks</button>
+      </div>
+
+      <div class="menu-grid" id="menu-grid">
+        <!-- JS populated -->
+      </div>
+
+      <p class="menu-note">* Menu and prices subject to change. Visit us or call for the latest offerings.<br>Full menu available at <strong>places.singleplatform.com</strong></p>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="page">
+    <div class="page-hero about-hero">
+      <div class="page-hero-content">
+        <span class="label">Our Story</span>
+        <h1>About Andie's</h1>
+        <p>A Lafayette institution built on good food and genuine hospitality.</p>
+      </div>
+    </div>
+
+    <div class="section-wrap">
+      <div class="about-grid">
+        <div class="about-text">
+          <span class="label">Who We Are</span>
+          <h2>A Tiny Vintage Diner with a Big Heart</h2>
+          <p>Nestled on Old U.S. 231 in Lafayette, Indiana, Andie's Restaurant has been serving up classic American diner fare with a warmth that keeps guests coming back week after week. We're proud of our honest cooking — generous portions, reasonable prices, and flavors that remind you of home.</p>
+          <p>Our atmosphere is unapologetically vintage. Slide into a booth, grab a coffee mug, and let our friendly staff take care of the rest. Whether it's a Sunday French toast, a midweek ham and beans with cornbread, or a classic burger — every plate is made with care.</p>
+          <p>With over 570 reviews and a 4.4-star rating, our guests have spoken. We're not fancy. We're Andie's.</p>
+          <div class="about-stats">
+            <div class="stat"><span>4.4★</span><p>Average Rating</p></div>
+            <div class="stat"><span>570+</span><p>Happy Guests</p></div>
+            <div class="stat"><span>$10–20</span><p>Per Person</p></div>
+          </div>
+        </div>
+        <div class="about-visual">
+          <div class="about-card card-1">
+            <span class="big-emoji">☕</span>
+            <strong>Fresh Coffee</strong>
+            <p>Bottomless cups, just like it should be.</p>
+          </div>
+          <div class="about-card card-2">
+            <span class="big-emoji">🥞</span>
+            <strong>Generous Portions</strong>
+            <p>You won't leave hungry. Promise.</p>
+          </div>
+          <div class="about-card card-3">
+            <span class="big-emoji">🤝</span>
+            <strong>Welcoming Staff</strong>
+            <p>Friendly faces every single visit.</p>
+          </div>
+          <div class="about-card card-4">
+            <span class="big-emoji">💰</span>
+            <strong>Reasonable Prices</strong>
+            <p>Quality food that won't break the bank.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="values-strip">
+        <div class="value"><h3>Our Promise</h3><p>Every dish is prepared fresh with quality ingredients. No shortcuts, no frozen shortcuts — just honest American cooking that fills you up and brings you back.</p></div>
+        <div class="value"><h3>Our Community</h3><p>We're proud to be part of Lafayette, Indiana. Our guests are our neighbors, and we treat them like family every single day we open those doors.</p></div>
+        <div class="value"><h3>Hours & Access</h3><p>Open 7 days a week from 7 AM to 2 PM. Breakfast and lunch served all day until close. Dine-in, takeaway, and delivery available.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALLERY ===== -->
+  <section id="gallery" class="page">
+    <div class="page-hero gallery-hero">
+      <div class="page-hero-content">
+        <span class="label">224 Photos</span>
+        <h1>Gallery</h1>
+        <p>A peek inside Andie's — from plate to place.</p>
+      </div>
+    </div>
+
+    <div class="section-wrap">
+      <div class="gallery-filter" id="gallery-filter">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="food">Food</button>
+        <button class="filter-btn" data-filter="interior">Interior</button>
+        <button class="filter-btn" data-filter="specials">Specials</button>
+      </div>
+
+      <div class="gallery-masonry" id="gallery-grid">
+        <!-- JS populated -->
+      </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+      <button class="lb-close" id="lb-close">✕</button>
+      <button class="lb-prev" id="lb-prev">‹</button>
+      <button class="lb-next" id="lb-next">›</button>
+      <div class="lb-content" id="lb-content"></div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="page">
+    <div class="page-hero contact-hero">
+      <div class="page-hero-content">
+        <span class="label">Come Visit Us</span>
+        <h1>Contact & Location</h1>
+        <p>We'd love to see you. Here's everything you need.</p>
+      </div>
+    </div>
+
+    <div class="section-wrap">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h2>Get In Touch</h2>
+
+          <div class="contact-block">
+            <div class="c-icon">📍</div>
+            <div>
+              <strong>Address</strong>
+              <p>2670 Old U.S. 231<br>Lafayette, IN 47909<br>United States</p>
+              <a href="https://maps.google.com/?q=2670+Old+US+231+Lafayette+IN" target="_blank" class="btn btn-sm">Get Directions →</a>
+            </div>
+          </div>
+
+          <div class="contact-block">
+            <div class="c-icon">📞</div>
+            <div>
+              <strong>Phone</strong>
+              <p><a href="tel:+17654740076">+1 (765) 474-0076</a></p>
+            </div>
+          </div>
+
+          <div class="contact-block">
+            <div class="c-icon">⏰</div>
+            <div>
+              <strong>Hours</strong>
+              <div class="hours-table">
+                <div class="hours-row"><span>Monday – Saturday</span><span>7:00 AM – 2:00 PM</span></div>
+                <div class="hours-row"><span>Sunday</span><span>7:00 AM – 2:00 PM</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-block">
+            <div class="c-icon">🔗</div>
+            <div>
+              <strong>Find Us Online</strong>
+              <div class="social-links">
+                <a href="https://www.facebook.com" target="_blank" class="social-btn">Facebook</a>
+                <a href="https://places.singleplatform.com" target="_blank" class="social-btn">Menu Online</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-block">
+            <div class="c-icon">🚗</div>
+            <div>
+              <strong>Services Available</strong>
+              <div class="service-tags">
+                <span class="tag">Dine-In</span>
+                <span class="tag">Takeaway</span>
+                <span class="tag">Delivery</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-col">
+          <div class="form-card">
+            <h3>Send Us a Message</h3>
+            <p>Questions, catering inquiries, or just want to say hello — we'll get back to you.</p>
+            <form id="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="fname">First Name</label>
+                  <input type="text" id="fname" placeholder="Jane" required />
+                </div>
+                <div class="form-group">
+                  <label for="lname">Last Name</label>
+                  <input type="text" id="lname" placeholder="Doe" required />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="jane@example.com" required />
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone (optional)</label>
+                <input type="tel" id="phone" placeholder="(765) 000-0000" />
+              </div>
+              <div class="form-group">
+                <label for="subject">Subject</label>
+                <select id="subject">
+                  <option value="">Select a topic...</option>
+                  <option>General Inquiry</option>
+                  <option>Catering / Group Orders</option>
+                  <option>Feedback</option>
+                  <option>Reservations</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" rows="4" placeholder="Tell us how we can help..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary full-width">Send Message</button>
+              <div class="form-success" id="form-success">✓ Thanks! We'll be in touch soon.</div>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <!-- Map placeholder -->
+      <div class="map-placeholder">
+        <div class="map-inner">
+          <span class="map-pin">📍</span>
+          <h3>2670 Old U.S. 231, Lafayette, IN 47909</h3>
+          <p>On Old U.S. 231 — easy parking, easy access.</p>
+          <a href="https://maps.google.com/?q=2670+Old+US+231+Lafayette+IN+47909" target="_blank" class="btn btn-primary">Open in Google Maps</a>
+        </div>
+        <div class="map-grid"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="footer-logo">Andie's</span>
+        <p>Classic American diner cooking<br>in the heart of Lafayette, Indiana.</p>
+      </div>
+      <div class="footer-links">
+        <strong>Pages</strong>
+        <a href="#home" class="nav-trigger" data-target="home">Home</a>
+        <a href="#menu" class="nav-trigger" data-target="menu">Menu</a>
+        <a href="#about" class="nav-trigger" data-target="about">About</a>
+        <a href="#gallery" class="nav-trigger" data-target="gallery">Gallery</a>
+        <a href="#contact" class="nav-trigger" data-target="contact">Contact</a>
+      </div>
+      <div class="footer-contact">
+        <strong>Contact</strong>
+        <p>2670 Old U.S. 231<br>Lafayette, IN 47909</p>
+        <a href="tel:+17654740076">+1 (765) 474-0076</a>
+        <p>Open 7 AM – 2 PM Daily</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Andie's Restaurant, Lafayette, IN. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
